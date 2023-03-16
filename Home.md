@@ -3,10 +3,10 @@ Welcome to the Learning_GitHub wiki!
 ### branch
 ```
 git branch service1
-   service1 branch 생성
+   # service1 branch 생성
 
 git branch -d service1 
-   service1 branch 삭제
+   # service1 branch 삭제
 ```
 
 ### checkout
