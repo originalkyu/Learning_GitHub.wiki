@@ -15,3 +15,10 @@ git checkout service1
 
 git checkout 해쉬값
 ```
+
+### log
+```
+git log
+
+git log --pretty=oneline
+```
