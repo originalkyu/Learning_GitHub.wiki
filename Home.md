@@ -12,4 +12,6 @@ git branch -d service1
 ### checkout
 ```
 git checkout service1
+
+git checkout 해쉬값
 ```
