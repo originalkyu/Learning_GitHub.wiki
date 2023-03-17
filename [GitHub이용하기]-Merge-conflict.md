@@ -3,7 +3,7 @@ Auto-merging a.c
 CONFLICT (content): Merge conflict in a.c
 Automatic merge failed; fix conflicts and then commit the result.
 ```
-두 브랜치에서 같은 파일을 수정하여 충돌이 발생했다면 git status로 확인
+두 브랜치에서 같은 파일을 수정했다면 main branch에서 merge할 때 충돌이 발생합니다. git status로 확인이 가능합니다.  
 ```
 $ git status
 
