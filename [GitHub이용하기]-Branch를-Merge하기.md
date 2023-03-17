@@ -31,3 +31,5 @@ Merge branch 's2'
 ```
 
 ### git merge --no-ff
+fast-forward merge에서는 HEAD가 옮겨질 뿐이므로 merge log가 남지 않는다.  
+-no-ff 옵션을 이용하면 fast-forward 관계에서도 merge log가 남는다.  
