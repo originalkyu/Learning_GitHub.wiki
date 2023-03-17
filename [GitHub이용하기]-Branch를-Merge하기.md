@@ -13,5 +13,5 @@ git branch -d service1
 * 브랜치의 변경 사항이 main에 적용된 후 브랜치를 유지할 필요가 없다면 삭제합니다.
 
 ### fast-forward
-이 때 main branch의 HEAD가 service1 branch로 이동합니다.  
+이 때 main branch의 HEAD가 service1 branch로 이동하는 것이므로 main branch에서는 add, commit이 필요없습니다.
 이것은 가장 기본적인 merge 방식으로 fast-forward merge라고 합니다.
