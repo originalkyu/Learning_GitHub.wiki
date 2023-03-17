@@ -12,4 +12,5 @@ local에서 README.md를 수정하는 중 오늘 작업을 시작하기 전에 m
 ```
 git stash
 git pull origin main
+
 ```
