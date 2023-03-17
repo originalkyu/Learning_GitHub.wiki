@@ -11,6 +11,11 @@ git reset --hard HEAD^
 * --hard: commit을 취소하고 파일을 unstaged 상태로 워킹 디렉터리에 보존. 
 
 soft 옵션 대신 hard 옵션을 사용한다면 수정한 내용이 모두 사라질 것입니다.
+```
+git reset --soft HEAD^
+git reset HEAD .
+```
+이렇게 한다면 수정된 내용을 지킨 상태로 commit, add를 취소할 수 있어요.
 
 ```
 git reset --hard HEAD~2
