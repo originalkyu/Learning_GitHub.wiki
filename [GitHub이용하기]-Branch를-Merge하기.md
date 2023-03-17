@@ -15,3 +15,17 @@ git branch -d service1
 ### fast-forward
 이 때 main branch의 HEAD가 service1 branch로 이동하는 것이므로 main branch에서는 add, commit이 필요없습니다.  
 이것은 가장 기본적인 merge 방식으로 fast-forward merge라고 합니다.
+
+
+### Three-way-merge
+s1 branch에서 s1.c를, s2 branch에서 s2.c를 추가하였고 각각 commit을 했다.  
+main에서 s1을 merge하고 s2를 merge하면 다음과 같은 텍스트가 vi로 열린다.  
+이제 :wq로 vi를 종료하면 merge가 완료된다.  
+```
+Merge branch 's2'
+# Please enter a commit message to explain why this merge is necessary,
+# especially if it merges an updated upstream into a topic branch.
+#
+# Lines starting with '#' will be ignored, and an empty message aborts
+# the commit.
+```
