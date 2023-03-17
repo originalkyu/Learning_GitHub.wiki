@@ -21,4 +21,6 @@ git checkout 해쉬값
 git log
 
 git log --pretty=oneline
+
+git log --pretty-oneline --graph -- all
 ```
