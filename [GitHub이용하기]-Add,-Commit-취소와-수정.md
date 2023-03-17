@@ -23,6 +23,12 @@ git reset --hard HEAD~2
 2개의 commit을 삭제합니다.  
 
 ```
+git reset --hard HEAD
+```
+이렇게 한다면 가장 최근의 commit으로 돌아갈 수 있어요.  
+git reset --hard HEAD^ 이렇게 하면 가장 최근의 commit이 사라져버리니 주의합니다.  
+
+```
 git commit --amend
 ```
 가장 최근에 한 commit의 메시지를 수정할 수 있습니다. vi 사용 주의  
